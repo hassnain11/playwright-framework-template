@@ -1,0 +1,46 @@
+{
+  "name": "playwright-framework",
+  "version": "1.0.0",
+  "description": "Reusable Playwright + TypeScript QA automation framework template",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:chromium": "cross-env BROWSER=chromium npx playwright test",
+    "test:firefox": "cross-env BROWSER=firefox npx playwright test",
+    "test:webkit": "cross-env BROWSER=webkit npx playwright test",
+    "test:smoke": "npx playwright test tests/smoke/",
+    "test:auth": "npx playwright test tests/auth/",
+    "test:crud": "npx playwright test tests/crud/",
+    "test:validation": "npx playwright test tests/validation/",
+    "test:e2e": "npx playwright test tests/e2e/",
+    "report": "npx playwright show-report",
+    "allure:generate": "npx allure generate allure-results --clean -o allure-report",
+    "allure:open": "npx allure open allure-report",
+    "allure:report": "npm run allure:generate && npm run allure:open",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "qa",
+    "template"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^20.0.0",
+    "allure-commandline": "^2.30.0",
+    "allure-playwright": "^3.0.0",
+    "cross-env": "^7.0.3",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "dotenv": "^16.0.0"
+  }
+}

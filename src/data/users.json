@@ -1,0 +1,30 @@
+{
+  "validUsers": [
+    {
+      "email": "valid@example.com",
+      "password": "Valid@123",
+      "scenario": "Valid Login",
+      "expectedResult": "success"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "email": "wrong@example.com",
+      "password": "Wrong@1",
+      "scenario": "Invalid Credentials",
+      "expectedResult": "failure"
+    },
+    {
+      "email": "",
+      "password": "",
+      "scenario": "Empty Fields",
+      "expectedResult": "failure"
+    },
+    {
+      "email": "not-an-email",
+      "password": "Anything@1",
+      "scenario": "Malformed Email",
+      "expectedResult": "failure"
+    }
+  ]
+}
